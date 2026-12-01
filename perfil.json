@@ -1,0 +1,127 @@
+{
+  "usuario_github": "Brunoasantos11",
+  "nome": "Bruno Andrade",
+  "apelido": "B.A.S",
+  "cargo": "Desenvolvedor de Sistemas",
+  "frase": "Python · PHP · JavaScript · C# · MySQL",
+  "avatar": "auto",
+  "banner": "banner.jpg",
+  "banner_posicao": 0.45,
+  "data_nascimento": "",
+  "mostrar_assinatura": true,
+  "sobre": "Sou o Bruno Andrade, o BAS. Desenvolvedor de sistemas: gosto de pegar uma ideia e transformar em algo que funciona, de sites e sistemas a agentes de IA.\nTrabalho com Python, PHP e JavaScript, uso MySQL no banco de dados e venho evoluindo em C#. Fiz parte do Prisma, um sistema de gestão escolar com IA criado como TCC. Fora do código, monto e desmonto PC por diversão.",
+  "blocos": [
+    {
+      "titulo": "Setup",
+      "itens": [
+        ["OS", "Windows 11, Linux"],
+        ["Uptime", "auto"],
+        ["Host", "Bruno Andrade"],
+        ["Kernel", "Desenvolvedor de Sistemas"],
+        ["IDE", "VSCode"]
+      ]
+    },
+    {
+      "titulo": "Linguagens",
+      "itens": [
+        ["Languages.Programming", "Python, PHP, JavaScript, C#"],
+        ["Languages.Computer", "HTML, CSS, JSON, SQL"],
+        ["Languages.Real", "Português, Inglês avançado"]
+      ]
+    },
+    {
+      "titulo": "Hobbies",
+      "itens": [
+        ["Hobbies.Software", "Sites, apps web e agentes de IA"],
+        ["Hobbies.Hardware", "Montar e desmontar PCs"]
+      ]
+    }
+  ],
+  "contato": [
+    ["LinkedIn", "https://www.linkedin.com/in/bruno-andrade-santos-b1791931b/"],
+    ["GitHub", "https://github.com/Brunoasantos11"]
+  ],
+  "contador_visitas": true,
+  "trajetoria": [
+    {
+      "tipo": "Formação",
+      "titulo": "Técnico em Desenvolvimento de Sistemas e Ensino Médio integrado à Administração",
+      "texto": "Formação técnica em Desenvolvimento de Sistemas, com foco em desenvolvimento de software e lógica de programação, cursada junto com o Ensino Médio integrado ao técnico em Administração, que trouxe a visão de gestão e da rotina administrativa das empresas.\nDesenvolvo aplicações com C#, Python, PHP e JavaScript, com MySQL para persistência de dados. A grade une fundamentos como estrutura de dados, engenharia de software e banco de dados a projetos práticos que simulam demandas reais do mercado, com prazo e entrega.",
+      "tags": ["Desenvolvimento de Sistemas", "Administração", "C#", "Python", "PHP", "JavaScript", "MySQL"]
+    },
+    {
+      "tipo": "Conquista",
+      "titulo": "Hackathon de 72 horas — 2º lugar",
+      "texto": "Participei da equipe que desenvolveu um site completo do zero, da concepção ao deploy, entregue funcionando dentro do prazo. Contribuí com boa parte das ideias do projeto e sugeri a forma de organizar o trabalho da equipe. Na prática: colaboração, decisões rápidas e foco em resultado.",
+      "tags": ["2º lugar", "72 horas", "Ideias", "Organização da equipe", "Deploy"]
+    },
+    {
+      "tipo": "Certificação",
+      "titulo": "Bolsista Cisco — Redes e Cibersegurança",
+      "texto": "Selecionado para a bolsa de estudos da Cisco, concluí as trilhas de Redes e de Cibersegurança com certificação. Estudei infraestrutura de redes, protocolos de comunicação e segurança da informação, o que amplia minha atuação para além do desenvolvimento, com visão de arquitetura de rede e sistemas distribuídos.",
+      "tags": ["Redes", "Cibersegurança", "Certificado Cisco"]
+    }
+  ],
+  "stack": [
+    {
+      "titulo": "Linguagens",
+      "itens": [
+        {"nome": "Python", "icone": "icones/python.png", "nivel": "Intermediário"},
+        {"nome": "PHP", "icone": "icones/php.png", "nivel": "Intermediário"},
+        {"nome": "JavaScript", "icone": "icones/javascript.png"},
+        {"nome": "C#", "icone": "icones/csharp.png", "nivel": "Iniciante"},
+        {"nome": "HTML", "icone": "icones/html.png"},
+        {"nome": "CSS", "icone": "icones/css.png"}
+      ]
+    },
+    {
+      "titulo": "Banco de dados",
+      "itens": [
+        {"nome": "MySQL", "icone": "icones/mysql.png"},
+        {"nome": "MariaDB", "icone": "icones/mariadb.png"}
+      ]
+    },
+    {
+      "titulo": "Ferramentas",
+      "itens": [
+        {"nome": "Git", "icone": "icones/git.png"},
+        {"nome": "GitHub", "icone": "icones/github.png"},
+        {"nome": "VSCode", "icone": "icones/vscode.png"},
+        {"nome": "Windows", "icone": "icones/windows.png"},
+        {"nome": "Linux", "icone": "icones/linux.png"}
+      ]
+    }
+  ],
+  "mostrar_github_stats": true,
+  "mostrar_invaders": true,
+  "projetos": {
+    "automatico": true,
+    "maximo": 6,
+    "destaques": [
+      {
+        "nome": "Prisma",
+        "descricao": "Sistema de gestão escolar com IA. TCC da ETEC JK.",
+        "linguagem": "Python",
+        "url": ""
+      },
+      {
+        "repo": "Reposit-rio-PHP",
+        "nome": "Repositório PHP",
+        "linguagem": "PHP"
+      }
+    ],
+    "ignorar": ["undevelopernoob"]
+  },
+  "lista_repositorios": {
+    "mostrar": true,
+    "maximo": 10,
+    "incluir_forks": false
+  },
+  "easter_eggs": {
+    "comentario": "se você está lendo o código do meu README, você é dos meus. honk honk. — BAS",
+    "dica_foto": "honk honk",
+    "dica_invaders": "dica: tem um disco voador que só aparece de vez em quando",
+    "botao_segredo": "não clique aqui",
+    "segredo": "   ██████╗  ██████╗ \n  ██╔════╝ ██╔════╝ \n  ██║  ███╗██║  ███╗\n  ██║   ██║██║   ██║\n  ╚██████╔╝╚██████╔╝\n   ╚═════╝  ╚═════╝ \n\n  Conquista desbloqueada: curioso nível máximo.\n  Me chama no LinkedIn e escreve \"honk\". Eu vou saber."
+  }
+}
