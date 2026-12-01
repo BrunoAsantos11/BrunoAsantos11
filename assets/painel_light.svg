@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="876" viewBox="0 0 1000 876" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<style>
+.f{opacity:0;animation:surge .9s ease-out forwards}
+@keyframes surge{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.f{opacity:1}}
+.brilho{animation:brilho 4s ease-in-out infinite}@keyframes brilho{0%,100%{opacity:.35}50%{opacity:.9}}.onda{animation:onda 9s ease-in-out infinite alternate}@keyframes onda{from{transform:translateY(-6px)}to{transform:translateY(6px)}}</style>
+<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset=".45" stop-color="#fcfbff"/><stop offset="1" stop-color="#ede4ff"/></linearGradient><clipPath id="bgC"><rect x="1" y="1" width="998" height="874" rx="10"/></clipPath></defs>
+<rect x=".5" y=".5" width="999" height="875" rx="10" fill="url(#bgG)" stroke="#e2d9f5"/>
+<g clip-path="url(#bgC)"><g class="onda" opacity=".18" fill="none" stroke="#8b5cf6" stroke-width="1"><path d="M640,916 C787.0,828.0 871.0,656.0 1060,661.0"/><path d="M682.0,916 C766.0,746.0 934.0,846.0 1060,781.0"/><path d="M640,916 C787.0,812.7692307692307 871.0,662.9230769230769 1060,664.0769230769231"/><path d="M682.0,916 C766.0,752.9230769230769 934.0,839.0769230769231 1060,776.3846153846154"/><path d="M640,916 C787.0,797.5384615384615 871.0,669.8461538461538 1060,667.1538461538462"/><path d="M682.0,916 C766.0,759.8461538461538 934.0,832.1538461538462 1060,771.7692307692307"/><path d="M640,916 C787.0,782.3076923076923 871.0,676.7692307692307 1060,670.2307692307693"/><path d="M682.0,916 C766.0,766.7692307692307 934.0,825.2307692307693 1060,767.1538461538462"/><path d="M640,916 C787.0,767.0769230769231 871.0,683.6923076923077 1060,673.3076923076923"/><path d="M682.0,916 C766.0,773.6923076923077 934.0,818.3076923076923 1060,762.5384615384615"/><path d="M640,916 C787.0,751.8461538461538 871.0,690.6153846153846 1060,676.3846153846154"/><path d="M682.0,916 C766.0,780.6153846153846 934.0,811.3846153846154 1060,757.9230769230769"/><path d="M640,916 C787.0,736.6153846153845 871.0,697.5384615384615 1060,679.4615384615385"/><path d="M682.0,916 C766.0,787.5384615384615 934.0,804.4615384615385 1060,753.3076923076923"/><path d="M640,916 C787.0,721.3846153846154 871.0,704.4615384615385 1060,682.5384615384615"/><path d="M682.0,916 C766.0,794.4615384615385 934.0,797.5384615384615 1060,748.6923076923077"/><path d="M640,916 C787.0,706.1538461538462 871.0,711.3846153846154 1060,685.6153846153846"/><path d="M682.0,916 C766.0,801.3846153846154 934.0,790.6153846153846 1060,744.0769230769231"/><path d="M640,916 C787.0,690.9230769230769 871.0,718.3076923076923 1060,688.6923076923077"/><path d="M682.0,916 C766.0,808.3076923076923 934.0,783.6923076923077 1060,739.4615384615385"/><path d="M640,916 C787.0,675.6923076923076 871.0,725.2307692307693 1060,691.7692307692307"/><path d="M682.0,916 C766.0,815.2307692307693 934.0,776.7692307692307 1060,734.8461538461538"/><path d="M640,916 C787.0,660.4615384615385 871.0,732.1538461538462 1060,694.8461538461538"/><path d="M682.0,916 C766.0,822.1538461538462 934.0,769.8461538461538 1060,730.2307692307693"/><path d="M640,916 C787.0,645.2307692307693 871.0,739.0769230769231 1060,697.9230769230769"/><path d="M682.0,916 C766.0,829.0769230769231 934.0,762.9230769230769 1060,725.6153846153846"/><path d="M640,916 C787.0,630.0 871.0,746.0 1060,701.0"/><path d="M682.0,916 C766.0,836.0 934.0,756.0 1060,721.0"/></g></g>
+<defs><linearGradient id="espV" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#e5484d" stop-opacity="1.0"/><stop offset="0.167" stop-color="#f2994a" stop-opacity="1.0"/><stop offset="0.333" stop-color="#f2c94c" stop-opacity="1.0"/><stop offset="0.500" stop-color="#6fcf97" stop-opacity="1.0"/><stop offset="0.667" stop-color="#56ccf2" stop-opacity="1.0"/><stop offset="0.833" stop-color="#5b8def" stop-opacity="1.0"/><stop offset="1.000" stop-color="#9b6dff" stop-opacity="1.0"/></linearGradient><linearGradient id="espH" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#e5484d" stop-opacity="1.0"/><stop offset="0.167" stop-color="#f2994a" stop-opacity="1.0"/><stop offset="0.333" stop-color="#f2c94c" stop-opacity="1.0"/><stop offset="0.500" stop-color="#6fcf97" stop-opacity="1.0"/><stop offset="0.667" stop-color="#56ccf2" stop-opacity="1.0"/><stop offset="0.833" stop-color="#5b8def" stop-opacity="1.0"/><stop offset="1.000" stop-color="#9b6dff" stop-opacity="1.0"/></linearGradient><filter id="desfoca" x="-10%" y="-400%" width="120%" height="900%"><feGaussianBlur stdDeviation="5"/></filter></defs>
+<rect class="brilho" x="60" y="-2" width="880" height="4" fill="url(#espH)" filter="url(#desfoca)"/>
+<rect x="60" y="0" width="880" height="1.5" fill="url(#espH)"/>
+<g class="f"><g transform="translate(56.0 196.8) scale(1.000)" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="7.76" fill="#5b5470" xml:space="preserve" style="white-space:pre">
+<text x="0" y="7.0" textLength="218.9" lengthAdjust="spacingAndGlyphs">                                     -==***+=..</text>
+<text x="0" y="15.8" textLength="228.2" lengthAdjust="spacingAndGlyphs">                                 ..=#++++++++*=..</text>
+<text x="0" y="24.6" textLength="232.9" lengthAdjust="spacingAndGlyphs">                                .=*++++++++++++*-.</text>
+<text x="0" y="33.3" textLength="246.8" lengthAdjust="spacingAndGlyphs">                              ..#+++++++++++*#####-..</text>
+<text x="0" y="42.1" textLength="242.2" lengthAdjust="spacingAndGlyphs">                              .+++++++++++*=.    :*-</text>
+<text x="0" y="50.9" textLength="242.2" lengthAdjust="spacingAndGlyphs">                             .:*++++++++++*-.     +-</text>
+<text x="0" y="59.6" textLength="242.2" lengthAdjust="spacingAndGlyphs">                            .-#++++++++++++*-.  :**:</text>
+<text x="0" y="68.4" textLength="237.5" lengthAdjust="spacingAndGlyphs">                           .-*++++++++++++++##*++:.</text>
+<text x="0" y="77.2" textLength="223.6" lengthAdjust="spacingAndGlyphs">                          .-*++++++++++++++++*-.</text>
+<text x="0" y="86.0" textLength="279.5" lengthAdjust="spacingAndGlyphs">              .+++++++.  .=*++++++++++++++++++*+.  .+++++++.</text>
+<text x="0" y="94.7" textLength="307.4" lengthAdjust="spacingAndGlyphs">         .:=+++=-----=+=.=+++++++++++++++++++++++.=+=-----=+++=:..</text>
+<text x="0" y="103.5" textLength="312.1" lengthAdjust="spacingAndGlyphs">       ..++=-----------=+*++++++++++++++++++++++*+=-----------=++..</text>
+<text x="0" y="112.3" textLength="321.4" lengthAdjust="spacingAndGlyphs">      .-+=-------------==++++++++++++++++++++++++==-------------=+-..</text>
+<text x="0" y="121.0" textLength="326.0" lengthAdjust="spacingAndGlyphs">    .-+=-------------===++++++++++++++++++++++++++===------------==+-.</text>
+<text x="0" y="129.8" textLength="330.7" lengthAdjust="spacingAndGlyphs">   .:*=-------------===++++++++++++++++++++++++++++===-------------=*:.</text>
+<text x="0" y="138.6" textLength="330.7" lengthAdjust="spacingAndGlyphs">   .#=-------------===+++++++++++++++++++++++++++++++==-------------=#.</text>
+<text x="0" y="147.4" textLength="335.3" lengthAdjust="spacingAndGlyphs">  .*=------=*+-----=++++++++++++++++++++++++++++++++++==----+*=------=#.</text>
+<text x="0" y="156.1" textLength="335.3" lengthAdjust="spacingAndGlyphs">  .*=--==*=-.:*====++++++++++++++++****++++++++++++++++====*:.-=*==--=#.</text>
+<text x="0" y="164.9" textLength="335.3" lengthAdjust="spacingAndGlyphs">  .*=--+=.    .#==+++++++++***##############***+++++++++==%.    .=+--=#.</text>
+<text x="0" y="173.7" textLength="330.7" lengthAdjust="spacingAndGlyphs">   .#=-+=.    .#+++++++**########################**+++++++%.    .-+-=#.</text>
+<text x="0" y="182.5" textLength="330.7" lengthAdjust="spacingAndGlyphs">   .#=+*..   ..#++++**###############################*++++#..   ..*+=#.</text>
+<text x="0" y="191.2" textLength="340.0" lengthAdjust="spacingAndGlyphs"> .:#%=+%#-.  .+++++######*+++**#############******#####+++++.  .-#%+=%#:.</text>
+<text x="0" y="200.0" textLength="340.0" lengthAdjust="spacingAndGlyphs"> :*-:==..#:  -*+++####**++++++++****####***++++++++*####+++*-  .#..==:-*:</text>
+<text x="0" y="208.8" textLength="340.0" lengthAdjust="spacingAndGlyphs"> -=.    .#:  -*++*###*+++++++=:::::::::-::::=++++++++*##*++*=  .#.    .=-</text>
+<text x="0" y="217.5" textLength="340.0" lengthAdjust="spacingAndGlyphs"> -=.   .-%:  -*++*##+=-===-..              . ..-++==--+#*++*=  .%=.   .=-</text>
+<text x="0" y="226.3" textLength="340.0" lengthAdjust="spacingAndGlyphs">..+*****+.   -*++*#*=---====-.              ..====-----**++*=   .+******:</text>
+<text x="0" y="235.1" textLength="284.1" lengthAdjust="spacingAndGlyphs">             -*++*#+----===--:..            .:--==----=+*++*-</text>
+<text x="0" y="243.9" textLength="284.1" lengthAdjust="spacingAndGlyphs">             ..#++##=------=*#*:.         .:=*#*=----=+*++%+.</text>
+<text x="0" y="252.6" textLength="284.1" lengthAdjust="spacingAndGlyphs">              .#++++++=-==*####*=.        .+#####+=--=+*+++*=</text>
+<text x="0" y="261.4" textLength="284.1" lengthAdjust="spacingAndGlyphs">              .#++++**=.=+#####*-.        .+*#####=-..-++++*-</text>
+<text x="0" y="270.2" textLength="284.1" lengthAdjust="spacingAndGlyphs">              .+*+++*-  .:+**+:..           :-+**-+:. .+++++.</text>
+<text x="0" y="278.9" textLength="284.1" lengthAdjust="spacingAndGlyphs">               .*+++=..=*+....               .....=*=. :++*-.</text>
+<text x="0" y="287.7" textLength="279.5" lengthAdjust="spacingAndGlyphs">               .=+++=.:---::.-=****--:-===*****-:::==-:++*=.</text>
+<text x="0" y="296.5" textLength="270.1" lengthAdjust="spacingAndGlyphs">                ..-##+-:..-..:-:..::.::.::. :-::::...-*#=.</text>
+<text x="0" y="305.3" textLength="265.5" lengthAdjust="spacingAndGlyphs">                   .+#*+=-...-=::::.====::::.--...:-+*#=.</text>
+<text x="0" y="314.0" textLength="265.5" lengthAdjust="spacingAndGlyphs">                    .+##**+-:....-=======--.....:+**##=..</text>
+<text x="0" y="322.8" textLength="260.8" lengthAdjust="spacingAndGlyphs">                .. .::-#####*+=-.....  . ...:-+######:..</text>
+<text x="0" y="331.6" textLength="279.5" lengthAdjust="spacingAndGlyphs">              .-=#*#*++++*##########++++++*######**++*###=-.</text>
+<text x="0" y="340.3" textLength="288.8" lengthAdjust="spacingAndGlyphs">            .+##++++++++==---+***##########*++++::..:::===##*.</text>
+<text x="0" y="349.1" textLength="298.1" lengthAdjust="spacingAndGlyphs">          .+#*++++++==----:.-+++++==--=--++++=--------::::--+#+.</text>
+<text x="0" y="357.9" textLength="302.7" lengthAdjust="spacingAndGlyphs">         .#*+++++++-----:.:=++++=-------.:++++=----------=++++*#.</text>
+<text x="0" y="366.7" textLength="312.1" lengthAdjust="spacingAndGlyphs">       ..+#*+++++**+--:..-+++++=---------.-+++++=--=++++=-++++*#+..</text>
+<text x="0" y="375.4" textLength="321.4" lengthAdjust="spacingAndGlyphs">    ...-###**********+:-++++++---+******+-.:++++++++++++++++++*#%#-..</text>
+<text x="0" y="384.2" textLength="326.0" lengthAdjust="spacingAndGlyphs">    .-*+++++#%#*+:..:##*++++---+**********+---++++*##:...+*#%%%%%%%#-.</text>
+<text x="0" y="393.0" textLength="326.0" lengthAdjust="spacingAndGlyphs">    .*+++++++*-.  .:**++++=--=***##+==+##***=---++++*#:.   -%%%%%%%%#.</text>
+<text x="0" y="401.7" textLength="326.0" lengthAdjust="spacingAndGlyphs">    .*+++++++*-.   =*+++++--=***#+:    :+%***=--+++++*=.   -%%%%%%%%#.</text>
+<text x="0" y="410.5" textLength="326.0" lengthAdjust="spacingAndGlyphs">    .=#*+++*#*:.   =*+++++*****#:       .:#*****+++++*=.   :*%%%%%%%=.</text>
+<text x="0" y="419.3" textLength="321.4" lengthAdjust="spacingAndGlyphs">      .----:.      =*++++*****#:.        ..******++++*=.     .:----..</text>
+<text x="0" y="428.1" textLength="270.1" lengthAdjust="spacingAndGlyphs">               .:--+#++++***##:.           :##***++++#+-:.</text>
+<text x="0" y="436.8" textLength="279.5" lengthAdjust="spacingAndGlyphs">              .#%%%%%%#*+*##:               .:##*++#%#++##:.</text>
+<text x="0" y="445.6" textLength="284.1" lengthAdjust="spacingAndGlyphs">             .+%%%%%%%%%%%%=.                 :%*+++++++++%:.</text>
+<text x="0" y="454.4" textLength="284.1" lengthAdjust="spacingAndGlyphs">             .+%%%%%%%%%%%%%-                 :#+++++++++++*.</text>
+<text x="0" y="463.1" textLength="284.1" lengthAdjust="spacingAndGlyphs">             .+%%%%%%%%%%%%-.                 :#+++++++++++*.</text>
+<text x="0" y="471.9" textLength="284.1" lengthAdjust="spacingAndGlyphs">              .*%%%%%%%%%#-..                 .:#*+++++++##..</text>
+<text x="0" y="480.7" textLength="270.1" lengthAdjust="spacingAndGlyphs">                .:#####=..                      .=#******:</text>
+</g></g>
+<rect x="421" y="56" width="1" height="764" fill="#eee8fa"/>
+<text class="f" x="446" y="58" font-size="11" letter-spacing="3" fill="#665d80">SOBRE MIM</text>
+<text class="f" style="animation-delay:0.04s" x="446" y="98" font-size="15" fill="#1c1530">Sou o Bruno Andrade, o BAS. Desenvolvedor de sistemas: gosto de</text>
+<text class="f" style="animation-delay:0.08s" x="446" y="122" font-size="15" fill="#1c1530">pegar uma ideia e transformar em algo que funciona, de sites e</text>
+<text class="f" style="animation-delay:0.12s" x="446" y="146" font-size="15" fill="#1c1530">sistemas a agentes de IA.</text>
+<text class="f" style="animation-delay:0.16s" x="446" y="178" font-size="15" fill="#1c1530">Trabalho com Python, PHP e JavaScript, uso MySQL no banco de dados</text>
+<text class="f" style="animation-delay:0.20s" x="446" y="202" font-size="15" fill="#1c1530">e venho evoluindo em C#. Fiz parte do Prisma, um sistema de gestão</text>
+<text class="f" style="animation-delay:0.24s" x="446" y="226" font-size="15" fill="#1c1530">escolar com IA criado como TCC. Fora do código, monto e desmonto</text>
+<text class="f" style="animation-delay:0.28s" x="446" y="250" font-size="15" fill="#1c1530">PC por diversão.</text>
+<text class="f" style="animation-delay:0.28s" x="446" y="300" font-size="11" letter-spacing="3" fill="#665d80">SETUP</text>
+<g class="f" style="animation-delay:0.33s">
+<text x="446" y="335" font-size="15" fill="#665d80">OS</text>
+<text x="944" y="335" font-size="15" text-anchor="end" fill="#1c1530">Windows 11, Linux</text>
+<rect x="446" y="346" width="498" height="1" fill="#eee8fa"/>
+</g>
+<g class="f" style="animation-delay:0.38s">
+<text x="446" y="367" font-size="15" fill="#665d80">Host</text>
+<text x="944" y="367" font-size="15" text-anchor="end" fill="#1c1530">Bruno Andrade</text>
+<rect x="446" y="378" width="498" height="1" fill="#eee8fa"/>
+</g>
+<g class="f" style="animation-delay:0.43s">
+<text x="446" y="399" font-size="15" fill="#665d80">Kernel</text>
+<text x="944" y="399" font-size="15" text-anchor="end" fill="#1c1530">Desenvolvedor de Sistemas</text>
+<rect x="446" y="410" width="498" height="1" fill="#eee8fa"/>
+</g>
+<g class="f" style="animation-delay:0.48s">
+<text x="446" y="431" font-size="15" fill="#665d80">IDE</text>
+<text x="944" y="431" font-size="15" text-anchor="end" fill="#1c1530">VSCode</text>
+<rect x="446" y="442" width="498" height="1" fill="#eee8fa"/>
+</g>
+<text class="f" style="animation-delay:0.48s" x="446" y="476" font-size="11" letter-spacing="3" fill="#665d80">LINGUAGENS</text>
+<g class="f" style="animation-delay:0.53s">
+<text x="446" y="511" font-size="15" fill="#665d80">Programming</text>
+<text x="944" y="511" font-size="15" text-anchor="end" fill="#1c1530">Python, PHP, JavaScript, C#</text>
+<rect x="446" y="522" width="498" height="1" fill="#eee8fa"/>
+</g>
+<g class="f" style="animation-delay:0.58s">
+<text x="446" y="543" font-size="15" fill="#665d80">Computer</text>
+<text x="944" y="543" font-size="15" text-anchor="end" fill="#1c1530">HTML, CSS, JSON, SQL</text>
+<rect x="446" y="554" width="498" height="1" fill="#eee8fa"/>
+</g>
+<g class="f" style="animation-delay:0.63s">
+<text x="446" y="575" font-size="15" fill="#665d80">Real</text>
+<text x="944" y="575" font-size="15" text-anchor="end" fill="#1c1530">Português, Inglês avançado</text>
+<rect x="446" y="586" width="498" height="1" fill="#eee8fa"/>
+</g>
+<text class="f" style="animation-delay:0.63s" x="446" y="620" font-size="11" letter-spacing="3" fill="#665d80">HOBBIES</text>
+<g class="f" style="animation-delay:0.68s">
+<text x="446" y="655" font-size="15" fill="#665d80">Software</text>
+<text x="944" y="655" font-size="15" text-anchor="end" fill="#1c1530">Sites, apps web e agentes de IA</text>
+<rect x="446" y="666" width="498" height="1" fill="#eee8fa"/>
+</g>
+<g class="f" style="animation-delay:0.73s">
+<text x="446" y="687" font-size="15" fill="#665d80">Hardware</text>
+<text x="944" y="687" font-size="15" text-anchor="end" fill="#1c1530">Montar e desmontar PCs</text>
+<rect x="446" y="698" width="498" height="1" fill="#eee8fa"/>
+</g>
+<text class="f" style="animation-delay:0.73s" x="446" y="732" font-size="11" letter-spacing="3" fill="#665d80">GITHUB</text>
+<g class="f" style="animation-delay:0.79s">
+<text x="446.0" y="782" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" fill="#1c1530">3</text>
+<text x="446.0" y="804" font-size="12" fill="#665d80">Repos</text>
+<text x="446.0" y="822" font-size="11" fill="#a69ebf">contribuiu em 4</text>
+</g>
+<g class="f" style="animation-delay:0.85s">
+<text x="545.6" y="782" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" fill="#1c1530">0</text>
+<text x="545.6" y="804" font-size="12" fill="#665d80">Stars</text>
+</g>
+<g class="f" style="animation-delay:0.91s">
+<text x="645.2" y="782" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" fill="#1c1530">4</text>
+<text x="645.2" y="804" font-size="12" fill="#665d80">Commits</text>
+</g>
+<g class="f" style="animation-delay:0.97s">
+<text x="744.8" y="782" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" fill="#1c1530">1</text>
+<text x="744.8" y="804" font-size="12" fill="#665d80">Followers</text>
+</g>
+<g class="f" style="animation-delay:1.03s">
+<text x="844.4" y="782" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" fill="#1c1530">1.326</text>
+<text x="844.4" y="804" font-size="12" fill="#665d80">Lines of code</text>
+<text x="844.4" y="822" font-size="11"><tspan fill="#2f7a48">+1.326</tspan><tspan fill="#a69ebf">  </tspan><tspan fill="#b03a5b">−0</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<style>
+.f{opacity:0;animation:surge .9s ease-out forwards}
+@keyframes surge{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.f{opacity:1}}
+</style>
+<text class="f" x="0" y="42" font-family="Georgia, 'Times New Roman', Times, serif" font-size="26" fill="#eeeaf7">Stack</text>
+<defs><linearGradient id="tE" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#e5484d" stop-opacity="1.0"/><stop offset="0.167" stop-color="#f2994a" stop-opacity="1.0"/><stop offset="0.333" stop-color="#f2c94c" stop-opacity="1.0"/><stop offset="0.500" stop-color="#6fcf97" stop-opacity="1.0"/><stop offset="0.667" stop-color="#56ccf2" stop-opacity="1.0"/><stop offset="0.833" stop-color="#5b8def" stop-opacity="1.0"/><stop offset="1.000" stop-color="#9b6dff" stop-opacity="1.0"/></linearGradient></defs>
+<rect class="f" style="animation-delay:.2s" x="0" y="58" width="1000" height="1" fill="#2e2350"/>
+<rect class="f" style="animation-delay:.3s" x="0" y="57" width="140" height="3" rx="1.5" fill="url(#tE)"/>
+</svg>
